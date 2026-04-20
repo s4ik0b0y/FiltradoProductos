@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filtro Dinámico de Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Filtro de Productos</h1>
+      <p class="subtitle">Busca y filtra productos en tiempo real</p>
+    </header>
+
+    <section class="filters">
+      <input type="text" id="searchInput" placeholder="Buscar por nombre..." />
+      <select id="categorySelect">
+        <option value="">Todas las categorías</option>
+        <option value="Tecnología">Tecnología</option>
+        <option value="Ropa">Ropa</option>
+        <option value="Hogar">Hogar</option>
+      </select>
+    </section>
+
+    <p class="count" id="count"></p>
+    <div class="grid" id="productGrid"></div>
+    <p class="empty" id="emptyMessage">No se encontraron productos con ese criterio.</p>
+  </div>
+
+  <!-- El script va AL FINAL del body, no en el head -->
+  <script src="script.js"></script>
+</body>
+</html>
